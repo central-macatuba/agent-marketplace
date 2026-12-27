@@ -25,7 +25,7 @@ Para instalar um pacote:
 apm install <package-name>@centralmacatuba
 ```
 
-**Requisitos de execução:** instalar o pacote APM adiciona os arquivos e configurações do skill, mas não publica os binários npm usados pelos servidores locais. O MCP local requer as versões **@centralmacatuba/api@0.1.1** e **@centralmacatuba/mcp@0.1.2**; o LSP requer **@centralmacatuba/api-lsp@0.1.2**. Verifique a disponibilidade dessas versões no npm antes de selecionar as conexões locais. O skill MCP também documenta a alternativa remota por Streamable HTTP no Worker de produção (`https://mcp.centralmacatuba.qzz.io/mcp`), que dispensa os binários locais.
+**Requisitos de execução:** instalar o pacote APM adiciona os arquivos e configurações do skill, mas não publica os binários npm usados pelos servidores locais. O MCP local requer as versões **@centralmacatuba/api@0.1.1** e **@centralmacatuba/mcp@0.1.3**; o LSP requer **@centralmacatuba/api-lsp@0.1.2**. Verifique a disponibilidade dessas versões no npm antes de selecionar as conexões locais. O skill MCP também documenta a alternativa remota por Streamable HTTP no Worker de produção (`https://mcp.centralmacatuba.qzz.io/mcp`), que dispensa os binários locais.
 
 ## Formatos publicados
 
