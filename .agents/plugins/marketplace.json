@@ -9,8 +9,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/centralmacatuba/mcp",
-        "ref": "27663f456fdbd17da6bfaab6c6ece1a22218d050",
-        "sha": "27663f456fdbd17da6bfaab6c6ece1a22218d050",
+        "ref": "25d3b47006c00481479fe3e744a22728a7e87fed",
+        "sha": "25d3b47006c00481479fe3e744a22728a7e87fed",
         "tag_pattern": "v{version}"
       },
       "policy": {
