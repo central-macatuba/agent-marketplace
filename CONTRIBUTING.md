@@ -1,6 +1,6 @@
 # Contribuição
 
-Obrigado por contribuir com o Central Macatuba Agent Marketplace.
+Obrigado por contribuir com o Central Macatuba - Agent Marketplace.
 
 ## Antes de propor um pacote
 
