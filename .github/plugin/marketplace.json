@@ -21,7 +21,7 @@
     {
       "name": "centralmacatuba-api-lsp",
       "description": "Static OpenAPI and public SDK language intelligence for HTTP request files and TypeScript or JavaScript workspaces.",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "source": {
         "source": "github",
         "repo": "centralmacatuba/api-lsp",
