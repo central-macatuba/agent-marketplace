@@ -20,8 +20,8 @@
       "source": {
         "source": "github",
         "repo": "centralmacatuba/mcp",
-        "ref": "f3a6cdde2f4ee92d19d7e50b39932480c72e63cc",
-        "sha": "f3a6cdde2f4ee92d19d7e50b39932480c72e63cc",
+        "ref": "a3cff04f501660d220ece09ae7354003c53b9fab",
+        "sha": "a3cff04f501660d220ece09ae7354003c53b9fab",
         "tag_pattern": "v{version}"
       }
     },
