@@ -27,6 +27,16 @@
         "repo": "centralmacatuba/api-lsp",
         "sha": "3ba73abdd4ad4c9697a7e5c566239441e0909aec"
       }
+    },
+    {
+      "name": "centralmacatuba-cli",
+      "description": "Use the official Central Macatuba - CLI to query public services, check status and authenticate with CM ID from the terminal.",
+      "version": "0.1.7",
+      "source": {
+        "source": "github",
+        "repo": "centralmacatuba/cli",
+        "sha": "c8829975a1e2220d6954057e5585be0928193e96"
+      }
     }
   ]
 }

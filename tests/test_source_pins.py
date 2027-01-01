@@ -9,6 +9,7 @@ class SourcePinConfigurationTests(unittest.TestCase):
             {
                 "centralmacatuba-mcp": "principal",
                 "centralmacatuba-api-lsp": "principal",
+                "centralmacatuba-cli": "principal",
             },
             SOURCE_BRANCHES,
         )

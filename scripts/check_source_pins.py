@@ -21,6 +21,7 @@ CONFIG = ROOT / "apm.yml"
 SOURCE_BRANCHES = {
     "centralmacatuba-mcp": "principal",
     "centralmacatuba-api-lsp": "principal",
+    "centralmacatuba-cli": "principal",
 }
 SHA_RE = re.compile(r"^[0-9a-f]{40}$")
 

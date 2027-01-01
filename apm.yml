@@ -48,3 +48,14 @@ marketplace:
         - typescript
         - centralmacatuba
         - macatuba
+    - name: centralmacatuba-cli
+      source: centralmacatuba/cli
+      ref: c8829975a1e2220d6954057e5585be0928193e96
+      description: Use the official Central Macatuba - CLI to query public services, check status and authenticate with CM ID from the terminal.
+      category: developer-tools
+      tags:
+        - cli
+        - command-line
+        - centralmacatuba
+        - macatuba
+        - api

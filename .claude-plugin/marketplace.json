@@ -45,6 +45,26 @@
         "sha": "3ba73abdd4ad4c9697a7e5c566239441e0909aec",
         "tag_pattern": "v{version}"
       }
+    },
+    {
+      "name": "centralmacatuba-cli",
+      "description": "Use the official Central Macatuba - CLI to query public services, check status and authenticate with CM ID from the terminal.",
+      "version": "0.1.7",
+      "tags": [
+        "cli",
+        "command-line",
+        "centralmacatuba",
+        "macatuba",
+        "api"
+      ],
+      "category": "developer-tools",
+      "source": {
+        "source": "github",
+        "repo": "centralmacatuba/cli",
+        "ref": "c8829975a1e2220d6954057e5585be0928193e96",
+        "sha": "c8829975a1e2220d6954057e5585be0928193e96",
+        "tag_pattern": "v{version}"
+      }
     }
   ]
 }
