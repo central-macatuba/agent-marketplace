@@ -11,6 +11,7 @@ class SourcePinConfigurationTests(unittest.TestCase):
                 "centralmacatuba-api-lsp": "principal",
                 "centralmacatuba-cli": "principal",
                 "centralmacatuba-status": "principal",
+                "centralmacatuba-api": "principal",
             },
             SOURCE_BRANCHES,
         )

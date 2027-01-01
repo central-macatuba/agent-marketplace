@@ -15,10 +15,11 @@ apm marketplace add centralmacatuba/agent-marketplace --name centralmacatuba
 apm marketplace browse centralmacatuba
 ```
 
-O catálogo publica atualmente quatro pacotes:
+O catálogo publica atualmente cinco pacotes:
 - **centralmacatuba-mcp**: integração de agentes com os serviços públicos da Central Macatuba por meio do MCP.
 - **centralmacatuba-api-lsp**: inteligência de linguagem baseada no OpenAPI e no SDK público para arquivos HTTP e projetos TypeScript/JavaScript.
 - **centralmacatuba-cli**: manual da CLI oficial para consultar serviços públicos, verificar status e autenticar com o CM ID pelo terminal.
+- **centralmacatuba-api**: manual instalável da API pública e do SDK `@centralmacatuba/api` — endpoints, formato de resposta e exemplos, sem autenticação de usuário.
 - **centralmacatuba-status**: manual da SDK `@centralmacatuba/status` para verificar se os serviços públicos estão no ar (Upptime e WebSocket Monitor), com a semântica de estados.
 
 Para instalar um pacote:

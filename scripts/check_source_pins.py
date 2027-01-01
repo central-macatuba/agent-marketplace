@@ -23,6 +23,7 @@ SOURCE_BRANCHES = {
     "centralmacatuba-api-lsp": "principal",
     "centralmacatuba-cli": "principal",
     "centralmacatuba-status": "principal",
+    "centralmacatuba-api": "principal",
 }
 SHA_RE = re.compile(r"^[0-9a-f]{40}$")
 
