@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://raw.githubusercontent.com/centralmacatuba/agent-marketplace/refs/heads/principal/marketplace.schema.json",
+  "$id": "https://raw.githubusercontent.com/central-macatuba/agent-marketplace/refs/heads/principal/marketplace.schema.json",
   "title": "Central Macatuba APM generated marketplace artifacts",
   "description": "Validates the generated marketplace.json formats emitted by the APM 0.39.4 output mappers. This schema covers generated JSON, not the source apm.yml manifest.",
   "anyOf": [
