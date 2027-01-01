@@ -47,6 +47,16 @@
         "repo": "centralmacatuba/api-sdk",
         "sha": "b74c6a2a4e5ee3c29224fd7773c4aeae4f6e2bc6"
       }
+    },
+    {
+      "name": "centralmacatuba-status",
+      "description": "Check whether Central Macatuba public services are up with the @centralmacatuba/status SDK over Upptime and the WebSocket Monitor.",
+      "version": "0.1.0",
+      "source": {
+        "source": "github",
+        "repo": "centralmacatuba/status-sdk",
+        "sha": "79e79c4bf5916b51175a2fccf2f15605a464273b"
+      }
     }
   ]
 }
