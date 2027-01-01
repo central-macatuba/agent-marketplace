@@ -72,3 +72,14 @@ marketplace:
         - typescript
         - centralmacatuba
         - macatuba
+    - name: centralmacatuba-status
+      source: centralmacatuba/status-sdk
+      ref: 79e79c4bf5916b51175a2fccf2f15605a464273b
+      description: Check whether Central Macatuba public services are up with the @centralmacatuba/status SDK over Upptime and the WebSocket Monitor.
+      category: developer-tools
+      tags:
+        - status
+        - uptime
+        - monitoring
+        - centralmacatuba
+        - macatuba
