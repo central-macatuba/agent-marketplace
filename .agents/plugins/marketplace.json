@@ -8,7 +8,7 @@
       "name": "centralmacatuba-mcp",
       "source": {
         "source": "url",
-        "url": "https://github.com/centralmacatuba/mcp",
+        "url": "https://github.com/central-macatuba/mcp",
         "ref": "966247718eb536db919e5233d91b5e1be9d2e580",
         "sha": "966247718eb536db919e5233d91b5e1be9d2e580",
         "tag_pattern": "v{version}"
@@ -23,7 +23,7 @@
       "name": "centralmacatuba-api-lsp",
       "source": {
         "source": "url",
-        "url": "https://github.com/centralmacatuba/api-lsp",
+        "url": "https://github.com/central-macatuba/api-lsp",
         "ref": "3ba73abdd4ad4c9697a7e5c566239441e0909aec",
         "sha": "3ba73abdd4ad4c9697a7e5c566239441e0909aec",
         "tag_pattern": "v{version}"
@@ -38,7 +38,7 @@
       "name": "centralmacatuba-cli",
       "source": {
         "source": "url",
-        "url": "https://github.com/centralmacatuba/cli",
+        "url": "https://github.com/central-macatuba/cli",
         "ref": "161cdabed028c362eb0044d6faf18394dc7d4d38",
         "sha": "161cdabed028c362eb0044d6faf18394dc7d4d38",
         "tag_pattern": "v{version}"
@@ -53,7 +53,7 @@
       "name": "centralmacatuba-api",
       "source": {
         "source": "url",
-        "url": "https://github.com/centralmacatuba/api-sdk",
+        "url": "https://github.com/central-macatuba/api-sdk",
         "ref": "b74c6a2a4e5ee3c29224fd7773c4aeae4f6e2bc6",
         "sha": "b74c6a2a4e5ee3c29224fd7773c4aeae4f6e2bc6",
         "tag_pattern": "v{version}"
@@ -68,7 +68,7 @@
       "name": "centralmacatuba-status",
       "source": {
         "source": "url",
-        "url": "https://github.com/centralmacatuba/status-sdk",
+        "url": "https://github.com/central-macatuba/status-sdk",
         "ref": "79e79c4bf5916b51175a2fccf2f15605a464273b",
         "sha": "79e79c4bf5916b51175a2fccf2f15605a464273b",
         "tag_pattern": "v{version}"
