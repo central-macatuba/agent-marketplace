@@ -2,7 +2,7 @@
 
 ## O que é este repositório?
 
-O centralmacatuba/agent-marketplace é um catálogo Git de pacotes para agentes de IA. Ele usa o [Agent Package Manager (APM)](https://microsoft.github.io/apm/) para descrever, validar e gerar os arquivos de Marketplace.
+O central-macatuba/agent-marketplace é um catálogo Git de pacotes para agentes de IA. Ele usa o [Agent Package Manager (APM)](https://microsoft.github.io/apm/) para descrever, validar e gerar os arquivos de Marketplace.
 
 O catálogo não hospeda um Registry HTTP e não contém os próprios pacotes. Cada entrada aponta para uma fonte mantida separadamente.
 
@@ -11,7 +11,7 @@ O catálogo não hospeda um Registry HTTP e não contém os próprios pacotes. C
 Instale o APM seguindo a documentação oficial e execute:
 
 ```bash
-apm marketplace add centralmacatuba/agent-marketplace --name centralmacatuba
+apm marketplace add central-macatuba/agent-marketplace --name centralmacatuba
 apm marketplace browse centralmacatuba
 ```
 
@@ -30,7 +30,7 @@ apm install <package-name>@centralmacatuba
 Depois que uma release do catálogo tiver sido publicada, registre-a usando a tag correspondente à versão declarada em apm.yml. Por exemplo, para a versão 0.1.0:
 
 ```bash
-apm marketplace add centralmacatuba/agent-marketplace#v0.1.0 --name centralmacatuba
+apm marketplace add central-macatuba/agent-marketplace#v0.1.0 --name centralmacatuba
 ```
 
 O exemplo só funcionará depois que a tag v0.1.0 existir no repositório. Tags de release devem ser criadas somente após a validação e aprovação da versão correspondente.
