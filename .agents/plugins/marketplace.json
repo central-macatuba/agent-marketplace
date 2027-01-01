@@ -35,12 +35,27 @@
       "category": "developer-tools"
     },
     {
-      "name": "centralmacatuba-api",
+      "name": "centralmacatuba-cli",
       "source": {
         "source": "url",
-        "url": "https://github.com/centralmacatuba/api-sdk",
-        "ref": "b74c6a2a4e5ee3c29224fd7773c4aeae4f6e2bc6",
-        "sha": "b74c6a2a4e5ee3c29224fd7773c4aeae4f6e2bc6",
+        "url": "https://github.com/centralmacatuba/cli",
+        "ref": "161cdabed028c362eb0044d6faf18394dc7d4d38",
+        "sha": "161cdabed028c362eb0044d6faf18394dc7d4d38",
+        "tag_pattern": "v{version}"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "developer-tools"
+    },
+    {
+      "name": "centralmacatuba-status",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/centralmacatuba/status-sdk",
+        "ref": "79e79c4bf5916b51175a2fccf2f15605a464273b",
+        "sha": "79e79c4bf5916b51175a2fccf2f15605a464273b",
         "tag_pattern": "v{version}"
       },
       "policy": {

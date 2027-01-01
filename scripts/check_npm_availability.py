@@ -14,6 +14,8 @@ REQUIRED_PACKAGES = {
     "@centralmacatuba/api": "0.1.0",
     "@centralmacatuba/mcp": "0.1.3",
     "@centralmacatuba/api-lsp": "0.1.3",
+    "@centralmacatuba/cli": "0.1.7",
+    "@centralmacatuba/status": "0.1.0",
 }
 
 

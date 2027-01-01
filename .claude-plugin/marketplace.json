@@ -47,24 +47,42 @@
       }
     },
     {
-      "name": "centralmacatuba-api",
-      "description": "Use the Central Macatuba public API and the @centralmacatuba/api TypeScript SDK — 31 public read endpoints, response envelope and real examples, no user authentication.",
-      "version": "0.1.2",
+      "name": "centralmacatuba-cli",
+      "description": "Use the official Central Macatuba - CLI to query public services, check status and authenticate with CM ID from the terminal.",
+      "version": "0.1.7",
       "tags": [
-        "api",
-        "rest",
-        "openapi",
-        "sdk",
-        "typescript",
+        "cli",
+        "command-line",
+        "centralmacatuba",
+        "macatuba",
+        "api"
+      ],
+      "category": "developer-tools",
+      "source": {
+        "source": "github",
+        "repo": "centralmacatuba/cli",
+        "ref": "161cdabed028c362eb0044d6faf18394dc7d4d38",
+        "sha": "161cdabed028c362eb0044d6faf18394dc7d4d38",
+        "tag_pattern": "v{version}"
+      }
+    },
+    {
+      "name": "centralmacatuba-status",
+      "description": "Check whether Central Macatuba public services are up with the @centralmacatuba/status SDK over Upptime and the WebSocket Monitor.",
+      "version": "0.1.0",
+      "tags": [
+        "status",
+        "uptime",
+        "monitoring",
         "centralmacatuba",
         "macatuba"
       ],
       "category": "developer-tools",
       "source": {
         "source": "github",
-        "repo": "centralmacatuba/api-sdk",
-        "ref": "b74c6a2a4e5ee3c29224fd7773c4aeae4f6e2bc6",
-        "sha": "b74c6a2a4e5ee3c29224fd7773c4aeae4f6e2bc6",
+        "repo": "centralmacatuba/status-sdk",
+        "ref": "79e79c4bf5916b51175a2fccf2f15605a464273b",
+        "sha": "79e79c4bf5916b51175a2fccf2f15605a464273b",
         "tag_pattern": "v{version}"
       }
     }
