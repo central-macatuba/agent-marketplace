@@ -45,6 +45,28 @@
         "sha": "3ba73abdd4ad4c9697a7e5c566239441e0909aec",
         "tag_pattern": "v{version}"
       }
+    },
+    {
+      "name": "centralmacatuba-api",
+      "description": "Use the Central Macatuba public API and the @centralmacatuba/api TypeScript SDK — 31 public read endpoints, response envelope and real examples, no user authentication.",
+      "version": "0.1.2",
+      "tags": [
+        "api",
+        "rest",
+        "openapi",
+        "sdk",
+        "typescript",
+        "centralmacatuba",
+        "macatuba"
+      ],
+      "category": "developer-tools",
+      "source": {
+        "source": "github",
+        "repo": "centralmacatuba/api-sdk",
+        "ref": "b74c6a2a4e5ee3c29224fd7773c4aeae4f6e2bc6",
+        "sha": "b74c6a2a4e5ee3c29224fd7773c4aeae4f6e2bc6",
+        "tag_pattern": "v{version}"
+      }
     }
   ]
 }
