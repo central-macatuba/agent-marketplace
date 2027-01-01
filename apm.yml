@@ -26,7 +26,7 @@ marketplace:
 
   packages:
     - name: centralmacatuba-mcp
-      source: centralmacatuba/mcp
+      source: central-macatuba/mcp
       ref: 966247718eb536db919e5233d91b5e1be9d2e580
       description: Connect agents to Central Macatuba public services through the local TypeScript MCP and production Cloudflare Worker Streamable HTTP server.
       category: developer-tools
@@ -37,7 +37,7 @@ marketplace:
         - macatuba
         - api
     - name: centralmacatuba-api-lsp
-      source: centralmacatuba/api-lsp
+      source: central-macatuba/api-lsp
       ref: 3ba73abdd4ad4c9697a7e5c566239441e0909aec
       description: Static OpenAPI and public SDK language intelligence for HTTP request files and TypeScript or JavaScript workspaces.
       category: developer-tools
@@ -49,7 +49,7 @@ marketplace:
         - centralmacatuba
         - macatuba
     - name: centralmacatuba-cli
-      source: centralmacatuba/cli
+      source: central-macatuba/cli
       ref: 161cdabed028c362eb0044d6faf18394dc7d4d38
       description: Use the official Central Macatuba - CLI to query public services, check status and authenticate with CM ID from the terminal.
       category: developer-tools
@@ -60,7 +60,7 @@ marketplace:
         - macatuba
         - api
     - name: centralmacatuba-api
-      source: centralmacatuba/api-sdk
+      source: central-macatuba/api-sdk
       ref: b74c6a2a4e5ee3c29224fd7773c4aeae4f6e2bc6
       description: Use the Central Macatuba public API and the @centralmacatuba/api TypeScript SDK — 31 public read endpoints, response envelope and real examples, no user authentication.
       category: developer-tools
@@ -73,7 +73,7 @@ marketplace:
         - centralmacatuba
         - macatuba
     - name: centralmacatuba-status
-      source: centralmacatuba/status-sdk
+      source: central-macatuba/status-sdk
       ref: 79e79c4bf5916b51175a2fccf2f15605a464273b
       description: Check whether Central Macatuba public services are up with the @centralmacatuba/status SDK over Upptime and the WebSocket Monitor.
       category: developer-tools
