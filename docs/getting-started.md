@@ -15,7 +15,7 @@ apm marketplace add centralmacatuba/agent-marketplace --name centralmacatuba
 apm marketplace browse centralmacatuba
 ```
 
-O catálogo publica atualmente centralmacatuba-mcp e centralmacatuba-api-lsp. Consulte a listagem para ver os pacotes disponíveis e suas informações.
+O catálogo publica atualmente centralmacatuba-mcp, centralmacatuba-api-lsp, centralmacatuba-cli e centralmacatuba-api. Consulte a listagem para ver os pacotes disponíveis e suas informações.
 
 Para instalar um pacote:
 

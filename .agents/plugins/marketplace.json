@@ -35,6 +35,21 @@
       "category": "developer-tools"
     },
     {
+      "name": "centralmacatuba-cli",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/centralmacatuba/cli",
+        "ref": "161cdabed028c362eb0044d6faf18394dc7d4d38",
+        "sha": "161cdabed028c362eb0044d6faf18394dc7d4d38",
+        "tag_pattern": "v{version}"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "developer-tools"
+    },
+    {
       "name": "centralmacatuba-api",
       "source": {
         "source": "url",
