@@ -11,7 +11,7 @@ Este repositório é um **catálogo Git**, não um Registry HTTP e não um monor
 Instale o [Agent Package Manager (APM)](https://microsoft.github.io/apm/) e registre este catálogo:
 
 ```bash
-apm marketplace add centralmacatuba/agent-marketplace --name centralmacatuba
+apm marketplace add central-macatuba/agent-marketplace --name centralmacatuba
 apm marketplace browse centralmacatuba
 ```
 
