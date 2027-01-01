@@ -8,7 +8,7 @@
     {
       "name": "centralmacatuba-mcp",
       "description": "Connect agents to Central Macatuba public services through the local TypeScript MCP and production Cloudflare Worker Streamable HTTP server.",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "tags": [
         "mcp",
         "model-context-protocol",
@@ -20,8 +20,8 @@
       "source": {
         "source": "github",
         "repo": "centralmacatuba/mcp",
-        "ref": "78d16c6e13c089cc11ffacfb9653d9e2915f19dd",
-        "sha": "78d16c6e13c089cc11ffacfb9653d9e2915f19dd",
+        "ref": "f3a6cdde2f4ee92d19d7e50b39932480c72e63cc",
+        "sha": "f3a6cdde2f4ee92d19d7e50b39932480c72e63cc",
         "tag_pattern": "v{version}"
       }
     },
