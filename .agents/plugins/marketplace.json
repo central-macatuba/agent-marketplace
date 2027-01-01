@@ -39,8 +39,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/centralmacatuba/cli",
-        "ref": "c8829975a1e2220d6954057e5585be0928193e96",
-        "sha": "c8829975a1e2220d6954057e5585be0928193e96",
+        "ref": "161cdabed028c362eb0044d6faf18394dc7d4d38",
+        "sha": "161cdabed028c362eb0044d6faf18394dc7d4d38",
         "tag_pattern": "v{version}"
       },
       "policy": {
