@@ -38,7 +38,7 @@ marketplace:
         - api
     - name: centralmacatuba-api-lsp
       source: central-macatuba/api-lsp
-      ref: 3ba73abdd4ad4c9697a7e5c566239441e0909aec
+      ref: 6bae8221a95bed46f8f68eba45b4e8f0bb4838be
       description: Static OpenAPI and public SDK language intelligence for HTTP request files and TypeScript or JavaScript workspaces.
       category: developer-tools
       tags:
